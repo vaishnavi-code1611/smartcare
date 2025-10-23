@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Care</title>
+    <link rel="stylesheet" href="samrt care 4.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+     <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+     <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <h3>Smart Care</h3>
+      <!-- <p>Automotive Service Platform</p> -->
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="btn-primary">Get Started</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>A Smarter Way<br /><span>to Care for Your Vehicle</span></h1>
+        <p>
+          Smart Care strengthens customer loyalty for automotive service centers
+          by simplifying reminders, follow-ups, and appointments—ensuring timely
+          servicing and seamless after-sales care.
+        </p>
+        <button class="cta">Get Started</button>
+      </div>
+      <div class="hero-visual">
+        <div class="gradient-bg"></div>
+        <img src="Frame 290067.png" alt="Smart Care App" class="phone" />
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <h4>Simplify Workflows</h4>
+        <p>Automate reminders, service alerts, and follow-ups.</p>
+      </div>
+      <div class="feature">
+        <h4>Ensure Timely Servicing</h4>
+        <p>Never miss a service cycle with Smart Care scheduling.</p>
+      </div>
+      <div class="feature">
+        <h4>Build Loyalty</h4>
+        <p>Deliver a seamless after-sales experience customers remember.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- 2. Record Symptoms -->
+      <section id="follow-ups-section" class="feature-section">
+        <div class="text-content">
+          <h1>Follow-ups</h1>
+          <p>
+        <ul class="reminder-feature-list">
+ <ul class="feature-list">
+    <li>
+      <span class="icon">📞</span>
+      Call directly from the app
+    </li>
+    <li>
+      <span class="icon">💬</span>
+      Send reminders via a customizable message
+    </li>
+    <li>
+      <span class="icon">⭐</span>
+      Add to favorites for priority customers
+    </li>
+    <li>
+      <span class="icon">🔔</span>
+      Reminder pop-up with typed or voice-based remarks
+    </li>
+    <li>
+      <span class="icon">📈</span>
+      Helps reduce missed opportunities for servicing
+    </li>
+  </ul>
+</ul>
+          </p>
+        </div>
+        <div class="image-placeholder">
+    <img src="Group 290162.png" alt="Follow-ups and service appointments on Smart Care app">
+     <!-- Toggle Component -->
+    <!-- <div
+      class="togglebutton"
+    >
+      <button
+        id="upcomingBtn"
+        class="flex-1 py-2 px-4 rounded-full transition-all duration-300 text-white bg-gray-800 shadow-md"
+      >
+        Upcoming
+      </button>
+      <button
+        id="overdueBtn"
+        class="flex-1 py-2 px-4 rounded-full transition-all duration-300 text-gray-800 bg-transparent"
+      >
+        Overdue
+      </button>
+    </div> -->
+
+
+    <!-- Toggle Component -->
+    <div
+      class="togglebutton2"
+    >
+      <button
+        id="upcomingBtn2"
+        class="flex-1 py-2 px-4 rounded-full transition-all duration-300 text-white bg-gray-800 shadow-md"
+      >
+        Upcoming
+      </button>
+      <button
+        id="overdueBtn2"
+        class="flex-1 py-2 px-4 rounded-full transition-all duration-300 text-gray-800 bg-transparent"
+      >
+        Overdue
+      </button>
+    </div>
+</div>
+ 
+      </section>
+      
+ <!-- 3. Simplified Recording -->
+      <section id="service-appointments" class="feature-section reverse">
+        <div class="text-content">
+          <h2 class="section-title">Service<br/>Appointment</h2>
+          <p>
+            The input fields and bottom sheet instantly respond to the recording
+            of various symptoms, helping users quickly record symptoms and see
+            the results simultaneously. This offers a simplified recording
+            experience.
+          </p>
+        </div>
+        
+        <div class="image-placeholder">
+          <span class="placeholder-text">
+
+
+
+
+
+             <div class="w-full max-w-md bg-white rounded-3xl shadow-sm p-6">
+      <!-- Tab Navigation -->
+      <div class="flex gap-8 mb-8">
+        <button
+          id="followUpsTab"
+          class="pb-4 text-lg font-medium text-gray-400 transition-colors relative"
+        >
+          Follow-ups
+        </button>
+        <button
+          id="serviceTab"
+          class="pb-4 text-lg font-semibold text-gray-900 transition-colors relative"
+        >
+          Service Appointments
+          <span class="absolute bottom-0 left-0 w-1/2 h-0.5 bg-gray-900"></span>
+        </button>
+      </div>
+
+      <!-- Sub-tabs -->
+      <div class="inline-flex gap-0 mb-6 bg-gray-100 rounded-xl p-1">
+        <button
+          id="upcomingBtn"
+          class="px-4 py-1.5 text-sm font-semibold text-white bg-gray-800 rounded-lg transition-all"
+        >
+          Upcoming
+        </button>
+        <button
+          id="overdueBtn"
+          class="px-4 py-1.5 text-sm font-semibold text-gray-800 bg-transparent rounded-lg transition-all"
+        >
+          Overdue
+        </button>
+      </div>
+
+      <!-- Upcoming Appointments -->
+      <div id="upcomingList" class="space-y-3">
+        <div class="swipe-container rounded-2xl">
+          <div class="swipe-actions">
+            <button
+              class="w-20 h-full bg-green-500 flex items-center justify-center rounded-l-2xl call-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                />
+              </svg>
+            </button>
+            <button
+              class="w-20 h-full bg-gray-600 flex items-center justify-center edit-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="card-content p-4 rounded-2xl flex justify-between items-center hover:bg-[#DFE3ED] cursor-pointer group"
+          >
+            <div class="flex-1">
+              <h3 class="text-base font-bold text-gray-900">
+                Aarav Sharma
+                <span class="font-medium text-gray-500"
+                  >| Range Rover Velar</span
+                >
+              </h3>
+              <p class="text-sm text-gray-600 mt-1.5">
+                🔧 Scheduled Maintenance - 26th Sep
+              </p>
+            </div>
+            <div
+              class="text-gray-400 text-xl group-hover:text-gray-600 transition-colors"
+            >
+              →
+            </div>
+          </div>
+        </div>
+
+        <div class="swipe-container rounded-2xl">
+          <div class="swipe-actions">
+            <button
+              class="w-20 h-full bg-green-500 flex items-center justify-center rounded-l-2xl call-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                />
+              </svg>
+            </button>
+            <button
+              class="w-20 h-full bg-gray-600 flex items-center justify-center edit-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="card-content p-4 rounded-2xl flex justify-between items-center hover:bg-[#DFE3ED] cursor-pointer group"
+          >
+            <div class="flex-1">
+              <h3 class="text-base font-bold text-gray-900">
+                Ananya Banerjee
+                <span class="font-medium text-gray-500">| Range Rover</span>
+              </h3>
+              <p class="text-sm text-gray-600 mt-1.5">
+                🔧 Scheduled Maintenance - 26th Sep
+              </p>
+            </div>
+            <div
+              class="text-gray-400 text-xl group-hover:text-gray-600 transition-colors"
+            >
+              →
+            </div>
+          </div>
+        </div>
+
+        <div class="swipe-container rounded-2xl">
+          <div class="swipe-actions">
+            <button
+              class="w-20 h-full bg-green-500 flex items-center justify-center rounded-l-2xl call-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                />
+              </svg>
+            </button>
+            <button
+              class="w-20 h-full bg-gray-600 flex items-center justify-center edit-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="card-content p-4 rounded-2xl flex justify-between items-center hover:bg-[#DFE3ED] cursor-pointer group"
+          >
+            <div class="flex-1">
+              <h3 class="text-base font-bold text-gray-900">
+                Vikram Singh
+                <span class="font-medium text-gray-500">| Defender</span>
+              </h3>
+              <p class="text-sm text-gray-600 mt-1.5">
+                🔧 Scheduled Repair - 24th Oct
+              </p>
+            </div>
+            <div
+              class="text-gray-400 text-xl group-hover:text-gray-600 transition-colors"
+            >
+              →
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overdue Appointments -->
+      <div id="overdueList" class="space-y-3 hidden">
+        <div class="swipe-container rounded-2xl">
+          <div class="swipe-actions">
+            <button
+              class="w-20 h-full bg-green-500 flex items-center justify-center rounded-l-2xl call-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                />
+              </svg>
+            </button>
+            <button
+              class="w-20 h-full bg-gray-600 flex items-center justify-center edit-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="card-content p-4 bg-red-50 rounded-2xl flex justify-between items-center hover:bg-red-100 cursor-pointer group"
+          >
+            <div class="flex-1">
+              <h3 class="text-base font-bold text-gray-900">
+                Rahul Mehta
+                <span class="font-medium text-gray-500">| Discovery Sport</span>
+              </h3>
+              <p class="text-sm text-red-600 mt-1.5">
+                ⚠️ Service Overdue - 10th Sep
+              </p>
+            </div>
+            <div
+              class="text-gray-400 text-xl group-hover:text-gray-600 transition-colors"
+            >
+              →
+            </div>
+          </div>
+        </div>
+
+        <div class="swipe-container rounded-2xl">
+          <div class="swipe-actions">
+            <button
+              class="w-20 h-full bg-green-500 flex items-center justify-center rounded-l-2xl call-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                />
+              </svg>
+            </button>
+            <button
+              class="w-20 h-full bg-gray-600 flex items-center justify-center edit-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="card-content p-4 bg-red-50 rounded-2xl flex justify-between items-center hover:bg-red-100 cursor-pointer group"
+          >
+            <div class="flex-1">
+              <h3 class="text-base font-bold text-gray-900">
+                Priya Kapoor
+                <span class="font-medium text-gray-500"
+                  >| Range Rover Sport</span
+                >
+              </h3>
+              <p class="text-sm text-red-600 mt-1.5">
+                ⚠️ Service Overdue - 5th Sep
+              </p>
+            </div>
+            <div
+              class="text-gray-400 text-xl group-hover:text-gray-600 transition-colors"
+            >
+              →
+            </div>
+          </div>
+        </div>
+
+        <div class="swipe-container rounded-2xl">
+          <div class="swipe-actions">
+            <button
+              class="w-20 h-full bg-green-500 flex items-center justify-center rounded-l-2xl call-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                />
+              </svg>
+            </button>
+            <button
+              class="w-20 h-full bg-gray-600 flex items-center justify-center edit-btn"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="card-content p-4 bg-red-50 rounded-2xl flex justify-between items-center hover:bg-red-100 cursor-pointer group"
+          >
+            <div class="flex-1">
+              <h3 class="text-base font-bold text-gray-900">
+                Arjun Patel
+                <span class="font-medium text-gray-500">| Jaguar F-PACE</span>
+              </h3>
+              <p class="text-sm text-red-600 mt-1.5">
+                ⚠️ Service Overdue - 1st Sep
+              </p>
+            </div>
+            <div
+              class="text-gray-400 text-xl group-hover:text-gray-600 transition-colors"
+            >
+              →
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          </span>
+        </div>
+       
+      </section>
+      
+      <!-- 4. To-do list -->
+      <section id="performance-analytics-section" class="feature-section">
+        <div class="text-content">
+          <h2 class="section-title">Performance<br>Analytics</h2>
+          
+          <div class="subtitle-tags">
+            <span>1Day</span>
+            <span>1Month</span>
+            <span>1Year</span>
+          </div>
+          <p>Performance Analytics offers a personalized dashboard for employees to track call metrics, which promotes accountability.</p>
+        </div> 
+        <div class="image-placeholder">
+          <span class="placeholder-text">[To-do list UI]
+            
+
+
+             <!-- Call Analysis Interactive Component -->
+    <div class="call-analysis-container">
+      <div class="analysis-header">
+        <h3>Hourly Analysis</h3>
+      </div>
+
+      <div class="chart-container">
+        <div class="y-axis-label">Number of Calls</div>
+        <div class="y-axis">
+          <span>20</span>
+          <span>15</span>
+          <span>10</span>
+          <span>5</span>
+          <span>0</span>
+        </div>
+        <svg
+          class="line-chart"
+          viewBox="0 0 800 300"
+          preserveAspectRatio="none"
+        >
+          <!-- Grid lines -->
+          <line class="grid-line" x1="0" y1="0" x2="800" y2="0" />
+          <line class="grid-line" x1="0" y1="60" x2="800" y2="60" />
+          <line class="grid-line" x1="0" y1="120" x2="800" y2="120" />
+          <line class="grid-line" x1="0" y1="180" x2="800" y2="180" />
+          <line class="grid-line" x1="0" y1="240" x2="800" y2="240" />
+          <line class="grid-line" x1="0" y1="300" x2="800" y2="300" />
+
+          <!-- Area fills -->
+          <path
+            class="area-fill area-all"
+            d="M0,180 L66.7,160 L133.3,150 L200,165 L266.7,140 L333.3,120 L400,130 L466.7,145 L533.3,160 L600,150 L666.7,170 L733.3,190 L800,200 L800,300 L0,300 Z"
+          />
+
+          <path
+            class="area-fill area-connected"
+            d="M0,200 L66.7,185 L133.3,175 L200,190 L266.7,165 L333.3,150 L400,160 L466.7,170 L533.3,185 L600,175 L666.7,195 L733.3,210 L800,220 L800,300 L0,300 Z"
+          />
+
+          <!-- Lines -->
+          <path
+            class="line line-all"
+            d="M0,180 L66.7,160 L133.3,150 L200,165 L266.7,140 L333.3,120 L400,130 L466.7,145 L533.3,160 L600,150 L666.7,170 L733.3,190 L800,200"
+          />
+
+          <path
+            class="line line-connected"
+            d="M0,200 L66.7,185 L133.3,175 L200,190 L266.7,165 L333.3,150 L400,160 L466.7,170 L533.3,185 L600,175 L666.7,195 L733.3,210 L800,220"
+          />
+
+          <!-- Interactive dot -->
+          <circle class="interactive-dot" cx="133.3" cy="175" r="8" />
+          <line
+            class="vertical-indicator"
+            x1="133.3"
+            y1="0"
+            x2="133.3"
+            y2="300"
+          />
+        </svg>
+
+        <div class="time-labels">
+          <span>9 AM</span>
+          <span>10 AM</span>
+          <span>11 AM</span>
+          <span>12 PM</span>
+          <span>1 PM</span>
+          <span>2 PM</span>
+          <span>3 PM</span>
+          <span>4 PM</span>
+          <span>5 PM</span>
+          <span>6 PM</span>
+          <span>7 PM</span>
+          <span>8 PM</span>
+          <span>9 PM</span>
+        </div>
+        <div class="x-axis-label">Time</div>
+      </div>
+
+      <div class="tooltip" id="chartTooltip">
+        <div class="tooltip-time">10 AM</div>
+        <div class="tooltip-stat">
+          <span class="tooltip-label">All calls:</span>
+          <span class="tooltip-value">8</span>
+        </div>
+        <div class="tooltip-stat">
+          <span class="tooltip-label">Connected:</span>
+          <span class="tooltip-value">6</span>
+        </div>
+      </div>
+    </div>
+
+
+
+    
+          </span>
+        </div>
+      </section>
+
+      <!-- 5.analytics for services -->
+      <section id="analytics-dashboard-section" class="centered-feature">
+        <div class="text-content">
+          <h2 class="section-title">Analytics for service dashboard</h2>
+
+      
+
+
+          <p>
+         The Activity Dashboard acts as a centralized hub for managing service 
+         appointments and follow-ups, providing analytics on opened service requests,
+         targets, and overdue tasks.
+          </p>
+        </div>
+        <div class="image-placeholder wide-image">
+          <span class="placeholder-text">
+            <!-- 5. analytics for services  -->
+
+           <div class="tabs">
+        <button class="tab active">Service tasks</button>
+        <button class="enquiry">Enquiry bank<span>8</span></button>
+      </div>
+
+      <div class="filters">
+        <button class="filter active">MTD</button>
+        <button class="filter">QTD</button>
+        <button class="filter">YTD</button>
+      </div>
+
+      <div class="cards">
+        <div class="card small">
+          <div class="icon">💬</div>
+          <h1>18</h1>
+          <p>Service Requests opened</p>
+        </div>
+
+        <div class="card center-card">
+          <p class="text-top">You must pursue</p>
+          <h1>15</h1>
+          <p>More Service task to achieve your target</p>
+          <div class="icon target">🎯</div>
+        </div>
+
+        <div class="card small">
+          <div class="icon">❌</div>
+          <h1>3</h1>
+          <p>Overdue</p>
+        </div>
+      </div>
+</span>
+        </div>
+      </section>
+
+      <!-- 6. Discover Trends -->
+      <section id="quick-action-button-section" class="centered-feature">
+        <div class="text-content">
+          <h2 class="section-title">Quick Action Button</h2>
+          <p class="description">
+        The Quick Action Button is an always-accessible feature designed for speed and efficiency. 
+        It allows users to quickly create follow-ups, appointments, and reminders, which is particularly useful during busy hours.
+          </p>
+          <div class="subtitle-tags">
+            <span>Follow-ups</span>
+            <span>Appointments</span>
+            <span>Reminders</span>
+          </div>
+        </div>
+        <div class="image-placeholder wide-image">
+          <span class="placeholder-text">[Trends UI]</span>
+        </div>
+      </section>
+
+      <!-- 7. Export View -->
+      <!-- <section id="export-view-section" class="feature-section reverse">
+        <div class="text-content">
+          <h2 class="section-title">Export View</h2>
+          <p>
+            This feature allows users to easily export their health data and
+            trends for sharing with healthcare professionals or for personal
+            records.
+          </p>
+        </div>
+        <div class="image-placeholder">
+          <span class="placeholder-text">[Export UI]</span>
+        </div>
+      </section> -->
+
+      <!-- 8. Seizure Prediction -->
+      <section id="seizure-prediction-section" class="dark-section">
+        <div class="text-content">
+          <h2 class="section-title">Seizure<br />Prediction</h2>
+          <p>
+            Advanced algorithms analyze patterns to predict potential seizures,
+            giving users valuable time to prepare.
+          </p>
+          <h3 class="detection-text">Aura Detection</h3>
+        </div>
+      </section>
+
+      <!-- 9. Monitor Condition -->
+      <!-- <section id="monitor-condition-section" class="centered-feature">
+        <div class="text-content">
+          <h2 class="section-title">Monitor Condition</h2>
+          <p>
+            Keep a close eye on your health status with real-time monitoring and
+            updates.
+          </p>
+        </div>
+        <div class="image-placeholder wide-image">
+          <span class="placeholder-text">[Condition Monitoring UI]</span>
+        </div>
+      </section> -->
+
+      <!-- 10. Device Connection -->
+      <!-- <section id="device-connection-section" class="centered-feature">
+        <div class="text-content">
+          <h2 class="section-title">Device Connection</h2>
+          <p>
+            Seamlessly connect with various health monitoring devices to sync
+            your data automatically and effortlessly.
+          </p>
+        </div>
+        <div class="image-placeholder wide-image">
+          <span class="placeholder-text">[Device Connection UI]</span>
+        </div>
+      </section> -->
+    </div>
+
+
+    <!-- Discover Trends Section -->
+<section id="discover-trends-section" class="centered-feature">
+    <div class="discover-trends-content">
+        <div class="trends-header">
+            <div class="trends-tabs">
+                <button class="trends-tab active">Seizure</button>
+                <button class="trends-tab">Aura</button>
+                <button class="trends-tab">Recovery time</button>
+                <button class="trends-tab">Other</button>
+            </div>
+        </div>
+        
+        <h1 class="trends-title">Discover<br>Trends</h1>
+        
+        <div class="trends-visual">
+            <div class="phone-mockup-container">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <!-- Phone content with trend visualization -->
+                        <div class="trend-card left-card">
+                            <div class="trend-label">Seizure</div>
+                            <div class="trend-bar red"></div>
+                        </div>
+                        
+                        <div class="trend-card center-card">
+                            <div class="trend-text">On Average, you slept<br><strong>24hr 60min</strong> a day</div>
+                            <div class="trend-chart">
+                                <!-- Bar chart visualization -->
+                                <div class="chart-bars">
+                                    <div class="bar" style="height: 40%"></div>
+                                    <div class="bar" style="height: 35%"></div>
+                                    <div class="bar" style="height: 50%"></div>
+                                    <div class="bar" style="height: 45%"></div>
+                                    <div class="bar" style="height: 70%"></div>
+                                    <div class="bar active" style="height: 100%"></div>
+                                    <div class="bar" style="height: 55%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="trend-card right-card">
+                            <div class="bubble-chart">
+                                <div class="bubble large" style="background-color: #FF6B9D;">66%</div>
+                                <div class="bubble medium" style="background-color: #B8B8B8;">40%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="trend-card far-right-card">
+                            <div class="bubble-chart-multi">
+                                <div class="bubble small" style="background-color: #4ECDC4;"></div>
+                                <div class="bubble small" style="background-color: #95E1D3;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+  </body>
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-section about">
+        <h4>About Smart Care</h4>
+        <p>
+          Smart Care simplifies service reminders, follow-ups, and appointments,
+          strengthening customer loyalty in the automotive industry.
+        </p>
+      </div>
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section contact">
+        <h4>Contact Us</h4>
+        <p>Email: support@smartcare.com</p>
+        <p>Phone: +1 (555) 123-4567</p>
+      </div>
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="smartcare4.js"></script>
+</html>
